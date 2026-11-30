@@ -38,3 +38,17 @@
 [2026-08-26] Status: Published ✅ (no cover)
 [2026-08-26] NOTE: The Gemini switch reached the default branch at 03:05 UTC, ~3h after
              this run. 2026-08-27 is the first run that will see it.
+
+[2026-11-30] Source: Draft queue — drafts/mini-catapult.md (origin_date: 2026-05-01, Fam. Project)
+[2026-11-30] Title: "Build a Mini Catapult with Your Kids: The STEM Project That Makes Physics Click"
+[2026-11-30] Notion Newsletter Idea used: n/a (Catapult Cannon already marked Used? = YES in Notion)
+[2026-11-30] Ebook section used: n/a (published from draft queue)
+[2026-11-30] RSS feeds: 402 Payment Required — rss.app trial still expired
+[2026-11-30] Cover image: images/covers/mini-catapult.jpg (Gemini gemini-3.1-flash-image) — generated and pushed
+[2026-11-30] Status: Failed ❌ — SELLDONE_TOKEN rejected with error 11000 "Your token does not have access to this section."
+[2026-11-30] NOTE: Token is set in env but all Selldone API calls (GET /shops/2362/blogs and POST
+             /article/shop-blog/edit) return the same 11000 access error. This matches TASK.md Known
+             Open Item #4: the token likely needs to be regenerated in Selldone backoffice and updated
+             in the Claude Code environment secrets (backoffice:shop:write scope required).
+             Article ready to publish: cover image committed, draft at drafts/mini-catapult.md.
+             Re-run after updating SELLDONE_TOKEN to publish immediately.
