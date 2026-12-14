@@ -1,6 +1,9 @@
 ---
 title: "The 70/30 Rule: Why the Best Robotics Classes Spend Most of Their Time Away From Code"
-posted: false
+posted: true
+posted_date: 2026-12-14
+selldone_article_id: 792711
+slug: the-7030-rule-why-the-best-robotics-classes-spend-most-of-their-time-away-from-code
 body_format: html
 origin_date: 2026-12-14
 origin_source: 'Ebook section 4.2.2 — TokyMini 70/30 curriculum structure'

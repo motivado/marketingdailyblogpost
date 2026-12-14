@@ -38,3 +38,12 @@
 [2026-08-26] Status: Published ✅ (no cover)
 [2026-08-26] NOTE: The Gemini switch reached the default branch at 03:05 UTC, ~3h after
              this run. 2026-08-27 is the first run that will see it.
+
+[2026-12-14] Source: Ebook section 4.2.2 — TokyMini 70/30 curriculum structure (no new Instagram posts; RSS feeds returned empty; all Notion newsletter ideas exhausted)
+[2026-12-14] Title: "The 70/30 Rule: Why the Best Robotics Classes Spend Most of Their Time Away From Code" | Selldone article ID: 792711 | slug: the-7030-rule-why-the-best-robotics-classes-spend-most-of-their-time-away-from-code
+[2026-12-14] Notion Newsletter Idea used: n/a (all entries either Used or empty)
+[2026-12-14] Ebook section used: Chapter 4 — Section 4.2.2, TokyMini curriculum 70/30 split (soft skills vs electronics/programming)
+[2026-12-14] Cover image: images/covers/the-70-30-rule-robotics-class-creativity-not-coding.jpg (Gemini gemini-3.1-flash-image)
+[2026-12-14] RSS feeds: Both returned empty content (not XML) — feeds may have expired again
+[2026-12-14] NOTE: All "posted: false" draft files are actually already on the blog (published by earlier runs that didn't update front matter). No truly unposted drafts remain.
+[2026-12-14] Status: Published ✅
